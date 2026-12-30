@@ -1,6 +1,6 @@
 # Paper & Ink — Warm Editorial Workspace Pack
 
-> **先说一句**：这份 README 都是我让 AI 写的，我一眼都没看，直接把整个仓库丢给你自己的 AI 让它帮你配就行。个人建议用 **6.3 Astra**（思考程度随便，反正别用 Sol）。
+> **先说一句**：这份 README 都是我让 AI 写的，我一眼都没看，直接把整个仓库丢给你自己的 AI 让它帮你配就行。个人建议用 **6.3 Astra**（思考程度随便，反正别用 Sol不然你到时候就老实了）。
 
 一套面向 **Obsidian**、**T3 Code**、**Antigravity** 与**桌面壁纸**的暖纸深墨（Warm Editorial / Paper & Ink）主题、首页样式与手绘轮廓填充 SVG 资源包，支持浅色纸面与午夜深色双模式。
 
