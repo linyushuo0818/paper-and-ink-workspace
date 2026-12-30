@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <title>Paper &amp; Ink — Gilt margins</title>
+  <path d="M1 0V1000 M999 0V1000" stroke="#886336" opacity=".19" vector-effect="non-scaling-stroke"/>
+  <g fill="#BA8B40" opacity=".76">
+    <path d="M1 17h16v1H2v15H1Z M999 17h-16v1h15v15h1Z"/>
+    <path d="M10 21l3 4-3 4-3-4Z M990 21l3 4-3 4-3-4Z"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="stamp-clip">
+      <rect x="26" y="26" width="204" height="204" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#stamp-clip)">
+    <!-- Top-left: Prussian blue + warm ivory quarter-circle -->
+    <rect x="26" y="26" width="102" height="102" fill="#224978"/>
+    <path d="M 128 26 L 128 128 L 26 128 A 102 102 0 0 1 128 26 Z" fill="#F6EFDE"/>
+    <path d="M 128 60 L 128 128 L 60 128 A 68 68 0 0 1 128 60 Z" fill="#C6D7E2"/>
+
+    <!-- Top-right: Warm ivory + signature terracotta sun -->
+    <rect x="128" y="26" width="102" height="102" fill="#FAF9F5"/>
+    <circle cx="179" cy="77" r="34" fill="#D97757"/>
+    <circle cx="179" cy="77" r="14" fill="#B85C3F" opacity="0.28"/>
+
+    <!-- Bottom-left: Warm wheat + ink concentric quarter arcs -->
+    <rect x="26" y="128" width="102" height="102" fill="#E6D9BA"/>
+    <path d="M 26 204 A 26 26 0 0 1 52 230" fill="none" stroke="#242321" stroke-width="2.6" stroke-linecap="butt"/><path d="M 26 188 A 42 42 0 0 1 68 230" fill="none" stroke="#242321" stroke-width="2.6" stroke-linecap="butt"/><path d="M 26 172 A 58 58 0 0 1 84 230" fill="none" stroke="#242321" stroke-width="2.6" stroke-linecap="butt"/><path d="M 26 156 A 74 74 0 0 1 100 230" fill="none" stroke="#242321" stroke-width="2.6" stroke-linecap="butt"/><path d="M 26 140 A 90 90 0 0 1 116 230" fill="none" stroke="#242321" stroke-width="2.6" stroke-linecap="butt"/>
+
+    <!-- Bottom-right: Forest green + ivory dot matrix -->
+    <rect x="128" y="128" width="102" height="102" fill="#597965"/>
+    <circle cx="148.0" cy="148.0" r="3.1" fill="#F6EFDE"/><circle cx="163.5" cy="148.0" r="3.1" fill="#F6EFDE"/><circle cx="179.0" cy="148.0" r="3.1" fill="#F6EFDE"/><circle cx="194.5" cy="148.0" r="3.1" fill="#F6EFDE"/><circle cx="210.0" cy="148.0" r="3.1" fill="#F6EFDE"/><circle cx="148.0" cy="163.5" r="3.1" fill="#F6EFDE"/><circle cx="163.5" cy="163.5" r="3.1" fill="#F6EFDE"/><circle cx="179.0" cy="163.5" r="3.1" fill="#F6EFDE"/><circle cx="194.5" cy="163.5" r="3.1" fill="#F6EFDE"/><circle cx="210.0" cy="163.5" r="3.1" fill="#F6EFDE"/><circle cx="148.0" cy="179.0" r="3.1" fill="#F6EFDE"/><circle cx="163.5" cy="179.0" r="3.1" fill="#F6EFDE"/><circle cx="179.0" cy="179.0" r="3.1" fill="#F6EFDE"/><circle cx="194.5" cy="179.0" r="3.1" fill="#F6EFDE"/><circle cx="210.0" cy="179.0" r="3.1" fill="#F6EFDE"/><circle cx="148.0" cy="194.5" r="3.1" fill="#F6EFDE"/><circle cx="163.5" cy="194.5" r="3.1" fill="#F6EFDE"/><circle cx="179.0" cy="194.5" r="3.1" fill="#F6EFDE"/><circle cx="194.5" cy="194.5" r="3.1" fill="#F6EFDE"/><circle cx="210.0" cy="194.5" r="3.1" fill="#F6EFDE"/><circle cx="148.0" cy="210.0" r="3.1" fill="#F6EFDE"/><circle cx="163.5" cy="210.0" r="3.1" fill="#F6EFDE"/><circle cx="179.0" cy="210.0" r="3.1" fill="#F6EFDE"/><circle cx="194.5" cy="210.0" r="3.1" fill="#F6EFDE"/><circle cx="210.0" cy="210.0" r="3.1" fill="#F6EFDE"/>
+
+    <!-- Subtle internal Swiss hairlines -->
+    <line x1="128" y1="26" x2="128" y2="230" stroke="#242321" stroke-opacity="0.18" stroke-width="1.5"/>
+    <line x1="26" y1="128" x2="230" y2="128" stroke="#242321" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+  <!-- Crisp outer border legible on both light and dark cards -->
+  <rect x="26" y="26" width="204" height="204" rx="18" fill="none" stroke="#9B968A" stroke-opacity="0.65" stroke-width="2.5"/>
+</svg>

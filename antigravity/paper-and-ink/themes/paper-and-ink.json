@@ -1,0 +1,62 @@
+{
+  "id": "paper-and-ink",
+  "label": "Paper & Ink",
+  "mode": "light",
+  "seeds": {
+    "background": "#F7F1E5",
+    "foreground": "#3E2A1E",
+    "primary": "#3E2A1E",
+    "primaryForeground": "#FFFDF8",
+    "codeForeground": "#38291F",
+    "sidebar": "#EFE6D6",
+    "card": "#FFFDF8",
+    "homeGlow": "#D9A44100",
+    "border": "#65432630",
+    "cardBorder": "#65432638",
+    "link": "#804222",
+    "success": "#456044",
+    "warning": "#815511",
+    "error": "#9A3932",
+    "sidebarStrong": "#E7DAC6",
+    "cardStrong": "#FFFDF8",
+    "borderStrong": "#65432654",
+    "cardBorderStrong": "#65432661"
+  },
+  "syntax": {
+    "comment": "#726455",
+    "punctuation": "#6D5847",
+    "property": "#665073",
+    "deleted": "#993D30",
+    "inserted": "#426044",
+    "tag": "#85432E",
+    "constant": "#805326",
+    "number": "#805412",
+    "string": "#435F44",
+    "attrName": "#675172",
+    "builtin": "#745474",
+    "operator": "#654731",
+    "variable": "#3E2A1E",
+    "attrValue": "#435F44",
+    "keyword": "#84412D",
+    "function": "#785010",
+    "className": "#684F70",
+    "regex": "#894426"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-paper-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

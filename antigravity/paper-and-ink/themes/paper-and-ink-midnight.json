@@ -1,0 +1,62 @@
+{
+  "id": "paper-and-ink-midnight",
+  "label": "Paper & Ink — Midnight",
+  "mode": "dark",
+  "seeds": {
+    "background": "#2A1E16",
+    "foreground": "#F7F1E5",
+    "primary": "#E9C883",
+    "primaryForeground": "#2A1E16",
+    "codeForeground": "#F7F1E5",
+    "sidebar": "#21170F",
+    "card": "#37291F",
+    "homeGlow": "#D9A44100",
+    "border": "#E9C88338",
+    "cardBorder": "#E9C88340",
+    "link": "#E8B4A0",
+    "success": "#A8BFA5",
+    "warning": "#E6B95D",
+    "error": "#F19A89",
+    "sidebarStrong": "#1C140E",
+    "cardStrong": "#3F3025",
+    "borderStrong": "#E9C88360",
+    "cardBorderStrong": "#E9C88370"
+  },
+  "syntax": {
+    "comment": "#C6B49B",
+    "punctuation": "#CEBDAA",
+    "property": "#C5B8D9",
+    "deleted": "#F19A89",
+    "inserted": "#A8BFA5",
+    "tag": "#E8B4A0",
+    "constant": "#EAC482",
+    "number": "#E4B461",
+    "string": "#A8BFA5",
+    "attrName": "#C5B8D9",
+    "builtin": "#D6BADC",
+    "operator": "#DCC4AC",
+    "variable": "#F7F1E5",
+    "attrValue": "#A8BFA5",
+    "keyword": "#E8B4A0",
+    "function": "#EAC482",
+    "className": "#C5B8D9",
+    "regex": "#E8B4A0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-paper-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
