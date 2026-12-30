@@ -4,6 +4,20 @@
 
 > **开源说明**：本仓库中的所有个人笔记链接、本地私有路径与个人模型脚本均已移除；`obsidian/themes/Claude Warm` 保留原作者署名（`author: "Amo"`），其余首页布局 CSS、手绘 SVG、T3 Code / Antigravity 主题配置与壁纸均整理自本人的日常使用版本。
 
+## 效果预览
+
+| Obsidian — Study | Obsidian — Reading Room |
+| :---: | :---: |
+| ![Obsidian Study](previews/obsidian-study.png) | ![Obsidian Reading Room](previews/obsidian-reading-room.png) |
+
+| Antigravity — Paper & Ink | T3 Code — Paper & Ink |
+| :---: | :---: |
+| ![Antigravity Paper & Ink](previews/antigravity-paper-and-ink.png) | ![T3 Code Paper & Ink](previews/t3-code-paper-and-ink.png) |
+
+| Paper Garden — Daylight | Paper Garden — Midnight |
+| :---: | :---: |
+| ![Paper Garden Light](wallpapers/Paper-Garden-light.png) | ![Paper Garden Dark](wallpapers/Paper-Garden-dark.png) |
+
 ## 目录结构
 
 ```text
@@ -20,6 +34,7 @@
 │   └── paper-and-ink.png         # 配套浅 / 深双模式首屏插画底图
 ├── antigravity/
 │   └── paper-and-ink/            # Antigravity 插件包（浅色 / 深色主题 + 7 个 SVG）
+├── previews/                     # README 展示用实机示意图
 └── wallpapers/
     ├── Paper-Garden-light.png    # 浅色桌面壁纸（2000 × 1300）
     └── Paper-Garden-dark.png     # 午夜深色桌面壁纸（2000 × 1300）
